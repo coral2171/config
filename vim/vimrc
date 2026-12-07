@@ -55,5 +55,5 @@ set splitright                    " Open vertical splits to the right
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 " Syntax Highlighting and Filetype Support
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-syntax on                         " Enable syntax highlighting
+syntax enable                     " Enable syntax highlighting
 filetype plugin indent on         " Enable filetype detection, plugins, and indentation
